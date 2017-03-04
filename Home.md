@@ -1,10 +1,10 @@
 Welcome to the group2_project3 wiki!
 
-Group 2 Members:
-Mark B.
-Meagan O.
-Kevin T.
-Joseph S.
+Group 2 Members:  
+* Mark Bereza  
+* Meagan Olsen  
+* Kevin Turkington  
+* Joseph Struph    
 
 #Project 3 Links
 
