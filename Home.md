@@ -14,7 +14,7 @@ Joseph S.
 * [Expected Class Structure](https://github.com/OSU-CS361-W17/group2_project3/wiki/Expected-Class-Structure)
 
 ##Sequence Diagram
-* [Sequence Diagram](https://github.com/OSU-CS361-W17/group2_project3/wiki/Sequence-Diagram)
+* [Sequence Diagram](https://github.com/OSU-CS361-W17/group2_project3/blob/master/New%20Doc%202017-03-02_1.pdf)
 
 ##User Stories
 * [User Stories](https://github.com/OSU-CS361-W17/group2_project3/wiki/User-Stories)
