@@ -1,6 +1,6 @@
 #Welcome to Group 2's Project 3 Repo!
 
-##Group 2 Members:  
+Members:  
 * Mark Bereza  
 * Meagan Olsen  
 * Kevin Turkington  
