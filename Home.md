@@ -9,7 +9,7 @@ Joseph S.
 #Project 3 Links
 
 ##UML Diagrams
-* [Actual Class Structure](https://github.com/OSU-CS361-W17/group2_project3/blob/master/Actual%20Class%20Structure%202.PNG) 
+* [Actual Class Structure](https://github.com/OSU-CS361-W17/group2_project3/blob/master/Actual%20Class%20Structure%203.PNG) 
 * [Class Structure From Project Stage 2](https://github.com/OSU-CS361-W17/group2_project3/wiki/Class-Structure-From-Project-Stage-2)
 * [Expected Class Structure](https://github.com/OSU-CS361-W17/group2_project3/wiki/Expected-Class-Structure)
 
